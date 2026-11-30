@@ -51,7 +51,7 @@
          this with no JavaScript, which is why this assignment is HTML only. -->
     <section>
       <h2>Request a guide</h2>
-      <form action="#" method="get">
+      <form id="request-form" action="#" method="get">
         <!-- label's for matches the control's id. Clicking the label then puts
              the cursor in the right box, and screen readers can announce which
              label belongs to which control. -->
@@ -91,6 +91,7 @@
         <label for="message">Tell us about your trip</label>
         <textarea id="message" name="message" rows="5" placeholder="Example: two adults, interested in a Nairobi city walk, and we would like guide Wanjiru if she is free."></textarea>
 
+        <p class="form-msg" id="request-msg" aria-live="polite"></p>
         <button type="submit">Send Request</button>
       </form>
       <p>We reply within one working day. If your trip is less than three days away,
