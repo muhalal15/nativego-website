@@ -247,3 +247,13 @@ nav a.active {
   background: #FDE68A;
   color: #172554;
 }
+
+/* Keyboard users: a clear outline on whatever is focused. */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #EA580C;
+  outline-offset: 2px;
+}
