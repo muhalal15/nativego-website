@@ -241,3 +241,9 @@ button {
     border-top: 4px solid #EA580C;
   }
 }
+
+/* The menu link of the page being viewed (added by js/main.js). */
+nav a.active {
+  background: #FDE68A;
+  color: #172554;
+}
